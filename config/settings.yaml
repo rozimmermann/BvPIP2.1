@@ -32,82 +32,82 @@ analysis_parameters:
 # Density Analysis
 
 analysis_name: Density
-default_mode: float
+default_mode: decimal
 
 datasets:                                           # file_name : path
-  'MD1 Chain A': ../../data/raw/Density/MD1_A_BvPIP2.1_water_density.out
-  # 'MD1 Chain A 6DynCm': ../../data/raw/Density/MD1_6DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
-  # 'MD1 Chain A 12DynCm': ../../data/raw/Density/MD1_12DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
-  # 'MD1 Chain A 24DynCm': ../../data/raw/Density/MD1_24DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
-  # 'MD1 Chain A 50DynCm': ../../data/raw/Density/MD1_50DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD1 Chain A 0DynCm': ../../data/processed/Density/MD1_0DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD1 Chain A 6DynCm': ../../data/processed/Density/MD1_6DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD1 Chain A 12DynCm': ../../data/processed/Density/MD1_12DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD1 Chain A 24DynCm': ../../data/processed/Density/MD1_24DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD1 Chain A 50DynCm': ../../data/processed/Density/MD1_50DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
   
-  'MD1 Chain B': ../../data/raw/Density/MD1_B_BvPIP2.1_water_density.out
-  # 'MD1 Chain B 6DynCm': ../../data/raw/Density/MD1_6DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
-  # 'MD1 Chain B 12DynCm': ../../data/raw/Density/MD1_12DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
-  # 'MD1 Chain B 24DynCm': ../../data/raw/Density/MD1_24DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
-  # 'MD1 Chain B 50DynCm': ../../data/raw/Density/MD1_50DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD1 Chain B 0DynCm': ../../data/processed/Density/MD1_0DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD1 Chain B 6DynCm': ../../data/processed/Density/MD1_6DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD1 Chain B 12DynCm': ../../data/processed/Density/MD1_12DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD1 Chain B 24DynCm': ../../data/processed/Density/MD1_24DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD1 Chain B 50DynCm': ../../data/processed/Density/MD1_50DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
   
-  'MD1 Chain C': ../../data/raw/Density/MD1_C_BvPIP2.1_water_density.out
-  # 'MD1 Chain C 6DynCm': ../../data/raw/Density/MD1_6DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
-  # 'MD1 Chain C 12DynCm': ../../data/raw/Density/MD1_12DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
-  # 'MD1 Chain C 24DynCm': ../../data/raw/Density/MD1_24DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
-  # 'MD1 Chain C 50DynCm': ../../data/raw/Density/MD1_50DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD1 Chain C 0DynCm': ../../data/processed/Density/MD1_0DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD1 Chain C 6DynCm': ../../data/processed/Density/MD1_6DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD1 Chain C 12DynCm': ../../data/processed/Density/MD1_12DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD1 Chain C 24DynCm': ../../data/processed/Density/MD1_24DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD1 Chain C 50DynCm': ../../data/processed/Density/MD1_50DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
   
-  'MD1 Chain D': ../../data/raw/Density/MD1_D_BvPIP2.1_water_density.out
-  # 'MD1 Chain D 6DynCm': ../../data/raw/Density/MD1_6DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
-  # 'MD1 Chain D 12DynCm': ../../data/raw/Density/MD1_12DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
-  # 'MD1 Chain D 24DynCm': ../../data/raw/Density/MD1_24DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
-  # 'MD1 Chain D 50DynCm': ../../data/raw/Density/MD1_50DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD1 Chain D 0DynCm': ../../data/processed/Density/MD1_0DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD1 Chain D 6DynCm': ../../data/processed/Density/MD1_6DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD1 Chain D 12DynCm': ../../data/processed/Density/MD1_12DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD1 Chain D 24DynCm': ../../data/processed/Density/MD1_24DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD1 Chain D 50DynCm': ../../data/processed/Density/MD1_50DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
   
 
-  'MD2 Chain A': ../../data/raw/Density/MD2_A_BvPIP2.1_water_density.out
-  # 'MD2 Chain A 6DynCm': ../../data/raw/Density/MD2_6DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
-  # 'MD2 Chain A 12DynCm': ../../data/raw/Density/MD2_12DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
-  # 'MD2 Chain A 24DynCm': ../../data/raw/Density/MD2_24DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
-  # 'MD2 Chain A 50DynCm': ../../data/raw/Density/MD2_50DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD2 Chain A 0DynCm': ../../data/processed/Density/MD2_0DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD2 Chain A 6DynCm': ../../data/processed/Density/MD2_6DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD2 Chain A 12DynCm': ../../data/processed/Density/MD2_12DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD2 Chain A 24DynCm': ../../data/processed/Density/MD2_24DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD2 Chain A 50DynCm': ../../data/processed/Density/MD2_50DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
   
-  'MD2 Chain B': ../../data/raw/Density/MD2_B_BvPIP2.1_water_density.out
-  # 'MD2 Chain B 6DynCm': ../../data/raw/Density/MD2_6DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
-  # 'MD2 Chain B 12DynCm': ../../data/raw/Density/MD2_12DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
-  # 'MD2 Chain B 24DynCm': ../../data/raw/Density/MD2_24DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
-  # 'MD2 Chain B 50DynCm': ../../data/raw/Density/MD2_50DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD2 Chain B 0DynCm': ../../data/processed/Density/MD2_0DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD2 Chain B 6DynCm': ../../data/processed/Density/MD2_6DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD2 Chain B 12DynCm': ../../data/processed/Density/MD2_12DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD2 Chain B 24DynCm': ../../data/processed/Density/MD2_24DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD2 Chain B 50DynCm': ../../data/processed/Density/MD2_50DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
   
-  'MD2 Chain C': ../../data/raw/Density/MD2_C_BvPIP2.1_water_density.out
-  # 'MD2 Chain C 6DynCm': ../../data/raw/Density/MD2_6DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
-  # 'MD2 Chain C 12DynCm': ../../data/raw/Density/MD2_12DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
-  # 'MD2 Chain C 24DynCm': ../../data/raw/Density/MD2_24DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
-  # 'MD2 Chain C 50DynCm': ../../data/raw/Density/MD2_50DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD2 Chain C 0DynCm': ../../data/processed/Density/MD2_0DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD2 Chain C 6DynCm': ../../data/processed/Density/MD2_6DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD2 Chain C 12DynCm': ../../data/processed/Density/MD2_12DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD2 Chain C 24DynCm': ../../data/processed/Density/MD2_24DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD2 Chain C 50DynCm': ../../data/processed/Density/MD2_50DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
   
-  'MD2 Chain D': ../../data/raw/Density/MD2_D_BvPIP2.1_water_density.out
-  # 'MD2 Chain D 6DynCm': ../../data/raw/Density/MD2_6DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
-  # 'MD2 Chain D 12DynCm': ../../data/raw/Density/MD2_12DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
-  # 'MD2 Chain D 24DynCm': ../../data/raw/Density/MD2_24DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
-  # 'MD2 Chain D 50DynCm': ../../data/raw/Density/MD2_50DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD2 Chain D 0DynCm': ../../data/processed/Density/MD2_0DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD2 Chain D 6DynCm': ../../data/processed/Density/MD2_6DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD2 Chain D 12DynCm': ../../data/processed/Density/MD2_12DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD2 Chain D 24DynCm': ../../data/processed/Density/MD2_24DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD2 Chain D 50DynCm': ../../data/processed/Density/MD2_50DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
   
   
-  'MD3 Chain A': ../../data/raw/Density/MD3_A_BvPIP2.1_water_density.out
-  # 'MD3 Chain A 6DynCm': ../../data/raw/Density/MD3_6DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
-  # 'MD3 Chain A 12DynCm': ../../data/raw/Density/MD3_12DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
-  # 'MD3 Chain A 24DynCm': ../../data/raw/Density/MD3_24DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
-  # 'MD3 Chain A 50DynCm': ../../data/raw/Density/MD3_50DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD3 Chain A 0DynCm': ../../data/processed/Density/MD3_0DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD3 Chain A 6DynCm': ../../data/processed/Density/MD3_6DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD3 Chain A 12DynCm': ../../data/processed/Density/MD3_12DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD3 Chain A 24DynCm': ../../data/processed/Density/MD3_24DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
+  'MD3 Chain A 50DynCm': ../../data/processed/Density/MD3_50DynCm_CHAIN-A_BvPIP2.1_AVERAGED.out
   
-  'MD3 Chain B': ../../data/raw/Density/MD3_B_BvPIP2.1_water_density.out
-  # 'MD3 Chain B 6DynCm': ../../data/raw/Density/MD3_6DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
-  # 'MD3 Chain B 12DynCm': ../../data/raw/Density/MD3_12DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
-  # 'MD3 Chain B 24DynCm': ../../data/raw/Density/MD3_24DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
-  # 'MD3 Chain B 50DynCm': ../../data/raw/Density/MD3_50DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD3 Chain B 0DynCm': ../../data/processed/Density/MD3_0DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD3 Chain B 6DynCm': ../../data/processed/Density/MD3_6DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD3 Chain B 12DynCm': ../../data/processed/Density/MD3_12DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD3 Chain B 24DynCm': ../../data/processed/Density/MD3_24DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
+  'MD3 Chain B 50DynCm': ../../data/processed/Density/MD3_50DynCm_CHAIN-B_BvPIP2.1_AVERAGED.out
   
-  'MD3 Chain C': ../../data/raw/Density/MD3_C_BvPIP2.1_water_density.out
-  # 'MD3 Chain C 6DynCm': ../../data/raw/Density/MD3_6DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
-  # 'MD3 Chain C 12DynCm': ../../data/raw/Density/MD3_12DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
-  # 'MD3 Chain C 24DynCm': ../../data/raw/Density/MD3_24DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
-  # 'MD3 Chain C 50DynCm': ../../data/raw/Density/MD3_50DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD3 Chain C 0DynCm': ../../data/processed/Density/MD3_0DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD3 Chain C 6DynCm': ../../data/processed/Density/MD3_6DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD3 Chain C 12DynCm': ../../data/processed/Density/MD3_12DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD3 Chain C 24DynCm': ../../data/processed/Density/MD3_24DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
+  'MD3 Chain C 50DynCm': ../../data/processed/Density/MD3_50DynCm_CHAIN-C_BvPIP2.1_AVERAGED.out
   
-  'MD3 Chain D': ../../data/raw/Density/MD3_D_BvPIP2.1_water_density.out
-  # 'MD3 Chain D 6DynCm': ../../data/raw/Density/MD3_6DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
-  # 'MD3 Chain D 12DynCm': ../../data/raw/Density/MD3_12DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
-  # 'MD3 Chain D 24DynCm': ../../data/raw/Density/MD3_24DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
-  # 'MD3 Chain D 50DynCm': ../../data/raw/Density/MD3_50DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD3 Chain D 0DynCm': ../../data/processed/Density/MD3_0DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD3 Chain D 6DynCm': ../../data/processed/Density/MD3_6DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD3 Chain D 12DynCm': ../../data/processed/Density/MD3_12DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD3 Chain D 24DynCm': ../../data/processed/Density/MD3_24DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
+  'MD3 Chain D 50DynCm': ../../data/processed/Density/MD3_50DynCm_CHAIN-D_BvPIP2.1_AVERAGED.out
   
 analysis_parameters:
     feature_columns: ['Loads_avg', 'Loads_std']
@@ -221,75 +221,75 @@ analysis_name: Pf
 default_mode: float
 
 datasets:                                           # file_name : path
-  'MD1 Chain A': ../../data/raw/Pf/MD1_0DynCm_A_pfMatrixRef.npy
+  'MD1 Chain A 0DynCm': ../../data/raw/Pf/MD1_0DynCm_A_pfMatrixRef.npy
   'MD1 Chain A 6DynCm': ../../data/raw/Pf/MD1_6DynCm_A_pfMatrixRef.npy
   'MD1 Chain A 12DynCm': ../../data/raw/Pf/MD1_12DynCm_A_pfMatrixRef.npy
   'MD1 Chain A 24DynCm': ../../data/raw/Pf/MD1_24DynCm_A_pfMatrixRef.npy
   'MD1 Chain A 50DynCm': ../../data/raw/Pf/MD1_50DynCm_A_pfMatrixRef.npy
   
-  'MD1 Chain B': ../../data/raw/Pf/MD1_0DynCm_B_pfMatrixRef.npy
+  'MD1 Chain B 0DynCm': ../../data/raw/Pf/MD1_0DynCm_B_pfMatrixRef.npy
   'MD1 Chain B 6DynCm': ../../data/raw/Pf/MD1_6DynCm_B_pfMatrixRef.npy
   'MD1 Chain B 12DynCm': ../../data/raw/Pf/MD1_12DynCm_B_pfMatrixRef.npy
   'MD1 Chain B 24DynCm': ../../data/raw/Pf/MD1_24DynCm_B_pfMatrixRef.npy
   'MD1 Chain B 50DynCm': ../../data/raw/Pf/MD1_50DynCm_B_pfMatrixRef.npy
   
-  'MD1 Chain C': ../../data/raw/Pf/MD1_0DynCm_C_pfMatrixRef.npy
+  'MD1 Chain C 0DynCm': ../../data/raw/Pf/MD1_0DynCm_C_pfMatrixRef.npy
   'MD1 Chain C 6DynCm': ../../data/raw/Pf/MD1_6DynCm_C_pfMatrixRef.npy
   'MD1 Chain C 12DynCm': ../../data/raw/Pf/MD1_12DynCm_C_pfMatrixRef.npy
   'MD1 Chain C 24DynCm': ../../data/raw/Pf/MD1_24DynCm_C_pfMatrixRef.npy
   'MD1 Chain C 50DynCm': ../../data/raw/Pf/MD1_50DynCm_C_pfMatrixRef.npy
   
-  'MD1 Chain D': ../../data/raw/Pf/MD1_0DynCm_D_pfMatrixRef.npy
+  'MD1 Chain D 0DynCm': ../../data/raw/Pf/MD1_0DynCm_D_pfMatrixRef.npy
   'MD1 Chain D 6DynCm': ../../data/raw/Pf/MD1_6DynCm_D_pfMatrixRef.npy
   'MD1 Chain D 12DynCm': ../../data/raw/Pf/MD1_12DynCm_D_pfMatrixRef.npy
   'MD1 Chain D 24DynCm': ../../data/raw/Pf/MD1_24DynCm_D_pfMatrixRef.npy
   'MD1 Chain D 50DynCm': ../../data/raw/Pf/MD1_50DynCm_D_pfMatrixRef.npy
   
 
-  'MD2 Chain A': ../../data/raw/Pf/MD2_0DynCm_A_pfMatrixRef.npy
+  'MD2 Chain A 0DynCm': ../../data/raw/Pf/MD2_0DynCm_A_pfMatrixRef.npy
   'MD2 Chain A 6DynCm': ../../data/raw/Pf/MD2_6DynCm_A_pfMatrixRef.npy
   'MD2 Chain A 12DynCm': ../../data/raw/Pf/MD2_12DynCm_A_pfMatrixRef.npy
   'MD2 Chain A 24DynCm': ../../data/raw/Pf/MD2_24DynCm_A_pfMatrixRef.npy
   'MD2 Chain A 50DynCm': ../../data/raw/Pf/MD2_50DynCm_A_pfMatrixRef.npy
   
-  'MD2 Chain B': ../../data/raw/Pf/MD2_0DynCm_B_pfMatrixRef.npy
+  'MD2 Chain B 0DynCm': ../../data/raw/Pf/MD2_0DynCm_B_pfMatrixRef.npy
   'MD2 Chain B 6DynCm': ../../data/raw/Pf/MD2_6DynCm_B_pfMatrixRef.npy
   'MD2 Chain B 12DynCm': ../../data/raw/Pf/MD2_12DynCm_B_pfMatrixRef.npy
   'MD2 Chain B 24DynCm': ../../data/raw/Pf/MD2_24DynCm_B_pfMatrixRef.npy
   'MD2 Chain B 50DynCm': ../../data/raw/Pf/MD2_50DynCm_B_pfMatrixRef.npy
   
-  'MD2 Chain C': ../../data/raw/Pf/MD2_0DynCm_C_pfMatrixRef.npy
+  'MD2 Chain C 0DynCm': ../../data/raw/Pf/MD2_0DynCm_C_pfMatrixRef.npy
   'MD2 Chain C 6DynCm': ../../data/raw/Pf/MD2_6DynCm_C_pfMatrixRef.npy
   'MD2 Chain C 12DynCm': ../../data/raw/Pf/MD2_12DynCm_C_pfMatrixRef.npy
   'MD2 Chain C 24DynCm': ../../data/raw/Pf/MD2_24DynCm_C_pfMatrixRef.npy
   'MD2 Chain C 50DynCm': ../../data/raw/Pf/MD2_50DynCm_C_pfMatrixRef.npy
   
-  'MD2 Chain D': ../../data/raw/Pf/MD2_0DynCm_D_pfMatrixRef.npy
+  'MD2 Chain D 0DynCm': ../../data/raw/Pf/MD2_0DynCm_D_pfMatrixRef.npy
   'MD2 Chain D 6DynCm': ../../data/raw/Pf/MD2_6DynCm_D_pfMatrixRef.npy
   'MD2 Chain D 12DynCm': ../../data/raw/Pf/MD2_12DynCm_D_pfMatrixRef.npy
   'MD2 Chain D 24DynCm': ../../data/raw/Pf/MD2_24DynCm_D_pfMatrixRef.npy
   'MD2 Chain D 50DynCm': ../../data/raw/Pf/MD2_50DynCm_D_pfMatrixRef.npy
   
   
-  'MD3 Chain A': ../../data/raw/Pf/MD3_0DynCm_A_pfMatrixRef.npy
+  'MD3 Chain A 0DynCm': ../../data/raw/Pf/MD3_0DynCm_A_pfMatrixRef.npy
   'MD3 Chain A 6DynCm': ../../data/raw/Pf/MD3_6DynCm_A_pfMatrixRef.npy
   'MD3 Chain A 12DynCm': ../../data/raw/Pf/MD3_12DynCm_A_pfMatrixRef.npy
   'MD3 Chain A 24DynCm': ../../data/raw/Pf/MD3_24DynCm_A_pfMatrixRef.npy
   'MD3 Chain A 50DynCm': ../../data/raw/Pf/MD3_50DynCm_A_pfMatrixRef.npy
   
-  'MD3 Chain B': ../../data/raw/Pf/MD3_0DynCm_B_pfMatrixRef.npy
+  'MD3 Chain B 0DynCm': ../../data/raw/Pf/MD3_0DynCm_B_pfMatrixRef.npy
   'MD3 Chain B 6DynCm': ../../data/raw/Pf/MD3_6DynCm_B_pfMatrixRef.npy
   'MD3 Chain B 12DynCm': ../../data/raw/Pf/MD3_12DynCm_B_pfMatrixRef.npy
   'MD3 Chain B 24DynCm': ../../data/raw/Pf/MD3_24DynCm_B_pfMatrixRef.npy
   'MD3 Chain B 50DynCm': ../../data/raw/Pf/MD3_50DynCm_B_pfMatrixRef.npy
   
-  'MD3 Chain C': ../../data/raw/Pf/MD3_0DynCm_C_pfMatrixRef.npy
+  'MD3 Chain C 0DynCm': ../../data/raw/Pf/MD3_0DynCm_C_pfMatrixRef.npy
   'MD3 Chain C 6DynCm': ../../data/raw/Pf/MD3_6DynCm_C_pfMatrixRef.npy
   'MD3 Chain C 12DynCm': ../../data/raw/Pf/MD3_12DynCm_C_pfMatrixRef.npy
   'MD3 Chain C 24DynCm': ../../data/raw/Pf/MD3_24DynCm_C_pfMatrixRef.npy
   'MD3 Chain C 50DynCm': ../../data/raw/Pf/MD3_50DynCm_C_pfMatrixRef.npy
   
-  'MD3 Chain D': ../../data/raw/Pf/MD3_0DynCm_D_pfMatrixRef.npy
+  'MD3 Chain D 0DynCm': ../../data/raw/Pf/MD3_0DynCm_D_pfMatrixRef.npy
   'MD3 Chain D 6DynCm': ../../data/raw/Pf/MD3_6DynCm_D_pfMatrixRef.npy
   'MD3 Chain D 12DynCm': ../../data/raw/Pf/MD3_12DynCm_D_pfMatrixRef.npy
   'MD3 Chain D 24DynCm': ../../data/raw/Pf/MD3_24DynCm_D_pfMatrixRef.npy
