@@ -92,7 +92,7 @@ def load_file(path: Path):
 #   - dict  format: {'MD1': 'file1.csv', 'MD2': 'file2.csv'}
 # -------------------------------------------------------------------
 
-def load_datasets(datasets_spec, *, default_mode: pr.PrecisionMode = "float"):
+def load_datasets(datasets_spec, *, default_mode: pr.PrecisionMode = "float", base_dir: Path):
     
     """
     Returns:
@@ -102,6 +102,10 @@ def load_datasets(datasets_spec, *, default_mode: pr.PrecisionMode = "float"):
 
     def load_one(name: str, spec: dict) -> pd.DataFrame:
             path = Path(spec["path"])
+            
+            if not path.is_absolute():
+                path = base_dir / path
+            
             mode: pr.PrecisionMode = spec.get("mode", default_mode)
     
             df = load_file(path)          
@@ -144,7 +148,9 @@ def load_datasets(datasets_spec, *, default_mode: pr.PrecisionMode = "float"):
 # Analysis parameters loader & validator
 # -------------------------------------------------------------------
 
-def load_analysis_parameters(params: dict | None, *, analysis_name: str, default_mode: str) -> dict:
+def load_analysis_parameters(params: dict | None, *, analysis_name: str, default_mode: str,     
+                             plot_params: dict | None = None, output_params: dict | None = None) -> dict:
+    
     if params is None:
         params = {}
 
@@ -154,7 +160,7 @@ def load_analysis_parameters(params: dict | None, *, analysis_name: str, default
             f"got {type(params).__name__}"
         )
 
-    # Validación estructural suave (sin hardcodeo de keys)
+    # Validate analysis parameters
     for key, value in params.items():
         if isinstance(value, (list, tuple)) and len(value) == 0:
             raise ValueError(
@@ -166,7 +172,11 @@ def load_analysis_parameters(params: dict | None, *, analysis_name: str, default
                 f"Empty dict for parameter '{key}' in analysis '{analysis_name}'"
             )
 
-    # Metadata experimental (trazabilidad)
+    # Add plot and output configuration
+    params["plot_parameters"] = plot_params or {}
+    params["output"] = output_params or {}
+    
+    # Metadata for traceability
     params["_meta"] = {
         "analysis_name": analysis_name,
         "default_mode": default_mode,
@@ -180,6 +190,9 @@ def load_analysis_parameters(params: dict | None, *, analysis_name: str, default
 # -------------------------------------------------------------------
 
 def load_analysis_configs(settings_path: str):
+    settings_path = Path(settings_path).resolve()
+    base_dir = settings_path.parent
+    
     docs = yml.load_yaml_documents(settings_path)
 
     analysis_data: dict[str, dict[str, pd.DataFrame]] = {}
@@ -192,15 +205,31 @@ def load_analysis_configs(settings_path: str):
         # ---- Load datasets ----
         analysis_data[name] = load_datasets(
             doc.get("datasets", {}),
-            default_mode=default_mode
+            default_mode=default_mode, 
+            base_dir=base_dir
         )
 
         # ---- Load analysis parameters ----
         analysis_params[name] = load_analysis_parameters(
             doc.get("analysis_parameters"),
             analysis_name=name,
-            default_mode=default_mode
+            default_mode=default_mode, 
+            plot_params=doc.get("plot_parameters"),
+            output_params=doc.get("output")
         )
+        
+        # ---- Resolve output directory ----
+        output_path = analysis_params[name]["output"].get("output_path")
+
+        if output_path is not None:
+            output_path = Path(output_path)
+
+            if not output_path.is_absolute():
+                output_path = base_dir / output_path
+
+            analysis_params[name]["output"]["output_path"] = (
+                output_path.resolve()
+            )
 
     return analysis_data, analysis_params
 
